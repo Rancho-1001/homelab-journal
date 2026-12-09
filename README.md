@@ -1,0 +1,21 @@
+# Homelab Journal
+
+A hands-on networking lab I'm building to prepare for the CCNA — documented as I go, including the problems I hit and how I worked them. The lab runs on a used Dell OptiPlex 7070 Micro (i5-8500T, 32GB RAM, 512GB NVMe) with Proxmox VE as the hypervisor.
+
+**Host:** Proxmox VE 9.3 · `pve` · 192.168.50.2 (home LAN)
+**Gear waiting its turn:** TP-Link TL-SG108E managed switch, TP-Link UE300 USB gigabit adapter
+
+## Journal entries
+
+| # | Entry | Date |
+|---|---|---|
+| 001 | [Install Day — Proxmox VE on the OptiPlex 7070 Micro](journal/001-proxmox-install-day.md) | Dec 8–9, 2026 |
+
+## Roadmap
+
+- [x] Verify hardware, enable virtualization, install Proxmox VE
+- [ ] Switch updates to the no-subscription repository; reserve the host IP in the router
+- [ ] First services: Pi-hole + Uptime Kuma containers
+- [ ] Managed switch + VLAN segmentation
+- [ ] OPNsense firewall VM (USB adapter as second NIC)
+- [ ] GNS3 for CCNA labs
