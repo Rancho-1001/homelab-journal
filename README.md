@@ -11,6 +11,7 @@ A hands-on networking lab I'm building to prepare for the CCNA — documented as
 |---|---|---|
 | 001 | [Install Day — Proxmox VE on the OptiPlex 7070 Micro](journal/001-proxmox-install-day.md) | Dec 8–9, 2026 |
 | 002 | [Repo Fix, Pi-hole, and Uptime Kuma](journal/002-pihole-and-uptime-kuma.md) | Dec 9–10, 2026 |
+| 003 | [Tailscale Subnet Router](journal/003-tailscale-subnet-router.md) | Dec 11, 2026 |
 
 ## Roadmap
 
@@ -18,6 +19,7 @@ A hands-on networking lab I'm building to prepare for the CCNA — documented as
 - [x] Switch updates to the no-subscription repository
 - [ ] Reserve the host IP in the router (waiting on the router admin login)
 - [x] First services: Pi-hole + Uptime Kuma containers
+- [x] Tailscale subnet router — secure remote access to the whole lab
 - [ ] Managed switch + VLAN segmentation
 - [ ] OPNsense firewall VM (USB adapter as second NIC)
 - [ ] GNS3 for CCNA labs
